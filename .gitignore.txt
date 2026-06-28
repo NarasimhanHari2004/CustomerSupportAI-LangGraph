@@ -1,0 +1,21 @@
+# Virtual Environment
+.venv/
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# VS Code
+.vscode/
+
+# SQLite Database (optional)
+database/*.db
+
+# Chroma Vector Store
+customer_support_db/
+
+# Environment Variables
+.env
+
+# macOS
+.DS_Store

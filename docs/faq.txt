@@ -1,0 +1,17 @@
+Frequently Asked Questions
+
+Q: How do I reset my password?
+
+A: Go to Settings > Reset Password.
+
+Q: How do I download invoices?
+
+A: Billing Portal > Invoices.
+
+Q: How do I contact support?
+
+A: support@abctech.com
+
+Q: How do I change my subscription?
+
+A: Billing Portal.

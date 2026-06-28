@@ -1,0 +1,23 @@
+Technical Manual
+
+Login Issues
+
+Clear browser cache.
+
+Reset password.
+
+Verify internet connectivity.
+
+Application Crash
+
+Restart application.
+
+Update to latest version.
+
+Check available memory.
+
+Configuration Issues
+
+Verify configuration file.
+
+Restart service.

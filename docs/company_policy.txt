@@ -1,0 +1,21 @@
+ABC Technologies Customer Support Policy
+
+1. Customers are entitled to 24x7 support.
+
+2. Refund requests are processed only after approval by a human supervisor.
+
+3. Subscription cancellation requests require supervisor approval.
+
+4. Account closure requests require supervisor approval.
+
+5. Compensation requests require supervisor approval.
+
+6. Password reset requests can be processed automatically after identity verification.
+
+7. Technical issues are handled by Technical Support.
+
+8. Billing issues are handled by Billing Support.
+
+9. Sales queries are handled by Sales Support.
+
+10. Account management issues are handled by Account Support.
